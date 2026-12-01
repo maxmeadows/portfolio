@@ -306,4 +306,11 @@ footer {
   .about-details { flex-direction: column; }
 }
 
+.resume-embed {
+  width: 100%;
+  height: 600px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
 
+.resume-fallback { margin-top: 0.5rem; font-size: 0.9rem; }

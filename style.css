@@ -291,15 +291,12 @@ footer {
   margin-top: 2rem;
 }
 
-.about-details {
-  display: flex;
-  gap: 2rem;
-  margin-top: 2rem;
+.contact-line {
+  text-align: center;
+  margin: 2rem 0;
 }
 
-.about-details section {
-  flex: 1;              /* each takes half the width */
-}
+#about-resume { margin-top: 1rem; }
 
 /* stack on small screens */
 @media (max-width: 600px) {

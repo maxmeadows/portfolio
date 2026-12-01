@@ -293,14 +293,12 @@ footer {
 
 .contact-line {
   text-align: center;
-  margin: 2rem 0;
+  margin: 9rem 0;
+  font-size: 30px
 }
 
 #about-resume { margin-top: 1rem; }
 
-#about .contact-line {
-  margin: 3rem 0;          /* space above and below the Contact line */
-}
 
 /* stack on small screens */
 @media (max-width: 600px) {

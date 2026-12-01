@@ -273,7 +273,7 @@ footer {
 .about-photo {
   width: 500px;
   max-width: 100%;
-  height: auto;
+  height: 500px;
   border-radius: 8px;
   flex-shrink: 0;
 }

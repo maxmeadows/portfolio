@@ -306,7 +306,9 @@ footer {
 }
 
 .resume-embed {
-  width: 100%;
+  display: block;
+  width: 80%;
+  margin: 0 auto;
   height: 600px;
   border: 1px solid #ddd;
   border-radius: 6px;

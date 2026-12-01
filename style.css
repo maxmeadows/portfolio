@@ -317,8 +317,8 @@ footer {
 #portfolio .portfolio-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  max-width: 800px;
+  gap: 6rem;
+  max-width: 1200px;
   margin: 2rem auto 0;
 }
 
@@ -335,8 +335,8 @@ footer {
 
 #portfolio .portfolio-row figcaption {
   text-align: center;
-  margin-top: 0.75rem;
-  font-size: 0.95rem;
+  margin-top: 1.25rem;
+  font-size: 1.5rem;
 }
 
 @media (max-width: 600px) {

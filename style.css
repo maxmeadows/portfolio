@@ -286,9 +286,19 @@ footer {
   .about-photo { width: 180px; }
 }
 
-#about section {
-  clear: both;
+.about-details {
+  display: flex;
+  gap: 2rem;
   margin-top: 2rem;
+}
+
+.about-details section {
+  flex: 1;              /* each takes half the width */
+}
+
+/* stack on small screens */
+@media (max-width: 600px) {
+  .about-details { flex-direction: column; }
 }
 
 

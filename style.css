@@ -313,3 +313,62 @@ footer {
 }
 
 .resume-fallback { margin-top: 0.5rem; font-size: 0.9rem; }
+
+.hover-caption {
+  position: relative;
+  display: inline-block;   /* shrink to the image's size */
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.hover-caption img {
+  display: block;          /* removes the small gap under images */
+  width: 100%;
+  height: auto;
+}
+
+.hover-caption figcaption {
+  position: absolute;
+  inset: 0;                /* cover the whole image */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);   /* dark overlay */
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.hover-caption:hover figcaption,
+.hover-caption:focus-within figcaption {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .hover-caption figcaption {
+    position: static;
+    opacity: 1;
+    background: none;
+    color: inherit;
+  }
+}
+
+.portfolio-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* two equal columns */
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* stack on small screens */
+@media (max-width: 600px) {
+  .portfolio-row { grid-template-columns: 1fr; }
+}
+
+.portfolio-row .hover-caption {
+  display: block;
+  width: 100%;
+}

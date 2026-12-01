@@ -286,6 +286,11 @@ footer {
   .about-photo { width: 180px; }
 }
 
+#about section {
+  clear: both;
+  margin-top: 2rem;
+}
+
 .about-details {
   display: flex;
   gap: 2rem;

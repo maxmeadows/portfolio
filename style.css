@@ -254,3 +254,13 @@ footer {
   margin: 25px 0 0 0 !important;
   text-align: center;
 }
+
+.footer-icon {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 0.75rem;
+  color: inherit;
+  transition: opacity 0.2s;
+}
+.footer-icon:hover { opacity: 0.7; }
+

@@ -314,61 +314,54 @@ footer {
 
 .resume-fallback { margin-top: 0.5rem; font-size: 0.9rem; }
 
-.hover-caption {
+#portfolio .portfolio-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  max-width: 800px;          /* caps the total width of the pair */
+  margin: 2rem auto 0;
+}
+
+#portfolio .hover-caption {
   position: relative;
-  display: inline-block;   /* shrink to the image's size */
+  display: block;
+  width: 100%;
   margin: 0;
   overflow: hidden;
   border-radius: 8px;
 }
 
-.hover-caption img {
-  display: block;          /* removes the small gap under images */
+#portfolio .hover-caption img {
+  display: block;
   width: 100%;
   height: auto;
+  max-height: 350px;         /* stops tall images from getting huge */
+  object-fit: cover;
 }
 
-.hover-caption figcaption {
+#portfolio .hover-caption figcaption {
   position: absolute;
-  inset: 0;                /* cover the whole image */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 1rem;
   text-align: center;
   color: #fff;
-  background: rgba(0, 0, 0, 0.6);   /* dark overlay */
+  background: rgba(0, 0, 0, 0.6);
   opacity: 0;
   transition: opacity 0.3s;
+  pointer-events: none;      /* lets the hover reach the figure underneath */
 }
 
-.hover-caption:hover figcaption,
-.hover-caption:focus-within figcaption {
+#portfolio .hover-caption:hover figcaption,
+#portfolio .hover-caption:focus-within figcaption {
   opacity: 1;
 }
 
-@media (hover: none) {
-  .hover-caption figcaption {
-    position: static;
-    opacity: 1;
-    background: none;
-    color: inherit;
-  }
-}
-
-.portfolio-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;   /* two equal columns */
-  gap: 1.5rem;
-  margin-top: 2rem;
-}
-
-/* stack on small screens */
 @media (max-width: 600px) {
-  .portfolio-row { grid-template-columns: 1fr; }
-}
-
-.portfolio-row .hover-caption {
-  display: block;
-  width: 100%;
+  #portfolio .portfolio-row { grid-template-columns: 1fr; }
 }

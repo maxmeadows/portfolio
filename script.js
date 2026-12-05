@@ -31,11 +31,18 @@
 (function () {
   var box = document.getElementById('lightbox');
   var bigImg = document.getElementById('lightbox-img');
-  if (!box || !bigImg) return;
+  var caption = document.getElementById('lightbox-caption');
+  if (!box || !bigImg || !caption) return;
 
   function openBox(img) {
     bigImg.src = img.src;
     bigImg.alt = img.alt;
+
+    // Use the figcaption if the image is in a figure, otherwise the alt text
+    var fig = img.closest('figure');
+    var figCap = fig ? fig.querySelector('figcaption') : null;
+    caption.textContent = figCap ? figCap.textContent : img.alt;
+
     box.classList.add('open');
     box.setAttribute('aria-hidden', 'false');
   }

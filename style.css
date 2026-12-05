@@ -342,7 +342,7 @@ footer {
   object-fit: cover;       /* crop to fill instead of squishing */
   object-position: center; /* which part of the image stays visible */
 }
-}
+
 
 #portfolio .portfolio-row figcaption {
   text-align: center;

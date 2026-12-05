@@ -338,6 +338,10 @@ footer {
   width: 100%;
   height: auto;
   border-radius: 8px;
+  aspect-ratio: 4 / 3;     /* every thumbnail gets this shape */
+  object-fit: cover;       /* crop to fill instead of squishing */
+  object-position: center; /* which part of the image stays visible */
+}
 }
 
 #portfolio .portfolio-row figcaption {

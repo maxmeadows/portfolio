@@ -27,3 +27,30 @@
   });
   
 })(jQuery);
+
+(function () {
+  var box = document.getElementById('lightbox');
+  var bigImg = document.getElementById('lightbox-img');
+  if (!box || !bigImg) return;
+
+  function openBox(img) {
+    bigImg.src = img.src;
+    bigImg.alt = img.alt;
+    box.classList.add('open');
+    box.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeBox() {
+    box.classList.remove('open');
+    box.setAttribute('aria-hidden', 'true');
+  }
+
+  document.querySelectorAll('img.zoomable').forEach(function (img) {
+    img.addEventListener('click', function () { openBox(img); });
+  });
+
+  box.addEventListener('click', closeBox);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeBox();
+  });
+})();

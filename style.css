@@ -394,7 +394,9 @@ img.zoomable {
 #lightbox-caption {
   margin-top: 0.75rem;
   color: #fff;
-  font-size: 1rem;
+  font-size: 1.4rem;
+  margin-left: 150px;
+  margin-right: 150px;
 }
 
 

@@ -405,4 +405,6 @@ img.zoomable {
 
 h2 .heading-link {
   font-weight: normal;
+  margin-left: 0rem;
+  vertical-align: top;
 }

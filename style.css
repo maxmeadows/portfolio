@@ -379,4 +379,22 @@ img.zoomable {
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
 }
 
+.lightbox-figure {
+  margin: 0;
+  text-align: center;
+}
+
+.lightbox-figure img {
+  max-width: 95vw;
+  max-height: 80vh;   /* leaves room for the caption */
+  width: auto;
+  height: auto;
+}
+
+#lightbox-caption {
+  margin-top: 0.75rem;
+  color: #fff;
+  font-size: 1rem;
+}
+
 

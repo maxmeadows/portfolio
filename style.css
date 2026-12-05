@@ -403,4 +403,8 @@ img.zoomable {
   margin-right: 150px;
 }
 
-
+h2 .heading-link {
+  font-weight: normal;
+  margin-left: 0.75rem;
+  vertical-align: middle;
+}

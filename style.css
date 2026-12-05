@@ -386,7 +386,7 @@ img.zoomable {
 
 .lightbox-figure img {
   max-width: 95vw;
-  max-height: 80vh;   /* leaves room for the caption */
+  max-height: 85vh;   /* leaves room for the caption */
   width: auto;
   height: auto;
 }
